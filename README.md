@@ -1,0 +1,1 @@
+Open the .txt file to see how to download, what to download e.t.c to get rid of the WDF_VIOLATION BSOD when using Windows 11 on any Apple Device using the BootCamp 5 Drivers which dont offically work on Windows 11.
