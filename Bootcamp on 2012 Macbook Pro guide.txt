@@ -1,0 +1,12 @@
+How to fix WDF_VIOLATION BSOD when installing Windows 11 on (e.g. 2012 MacBook Pro)
+
+1. Once Windows 11 is installed use a flash drive to transfer brigadier.exe, 7-zip and download the latest version of python if it is not already installed 
+2. After this open command prompt as administrator and navigate to where your brigadier.exe file is then write "brigadier.exe -m MacBookPro16,1" and allow it to run
+3. Open the folder it created (This would be called BootCamp-061-62383) and navigate to "Bootcamp\Drivers\Apple\AppleHAL" and find the file "MacHALDriver.sys"
+4. After this move the MacHALDriver.sys to a flash drive and install the bootcamp version corresponding to your device (For this example i would use Bootcamp 5.0.50333 which can be downloaded from apples website) 
+5. Run setup.exe of the Bootcamp version corresponding to your Mac model but **DO NOT REBOOT WHEN IT ASKS** instead click reboot later
+6. Now hold shift and click restart from the start menu to reboot into the Windows Recovery Partition
+7. Once entering the Windows Recovery Partition Click Troubleshoot --> Advanced Options --> Startup Settings and hit restart
+8. Once the computer reboots press 4 when presented with startup options to enter safe mode
+9. Once you have entered the Desktop Environment open file explorer and navigate to C:\Windows\system32\drivers and copy the AppleHALDriver.sys file into the drivers folder and click "Replace file in this destination" when prompted then reboot
+10. Now restart once again to enter Normal Windows and all drivers should have loaded including the bootcamp control panels
